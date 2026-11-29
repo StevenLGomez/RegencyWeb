@@ -34,11 +34,19 @@ INSERT INTO deposit (id, dt, is_reconciled) VALUES(168, '2026-11-02', 0); -- Dep
 INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-10-13',  36696,  40, 42, 168, '',  'Main Street Renewal LLC');
 UPDATE deposit SET amount = (SELECT SUM(amount) FROM fees WHERE fk_deposit_id = 168) WHERE id = 168;
 
--- 2026-XX-XX Deposit 169
-INSERT INTO deposit (id, dt, is_reconciled) VALUES(169, '2026-11-XX', 0); -- Deposit 169
+-- 2026-11-09 Deposit 169
+INSERT INTO deposit (id, dt, is_reconciled) VALUES(169, '2026-11-09', 0); -- Deposit 169
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-12', 4212,  50, 12, 169, 'Brinkerhoff',  '');
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-09', 4097,  50, 21, 169, 'Darr',  '');
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-11',  108,  50, 22, 169, 'Muckerman',  '');
 INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-07', 5989,  50, 35, 169, 'Gomez',  '');
-
-
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-10', 1094,  50, 36, 169, 'Hristova',  '');
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-15',  109,  50, 38, 169, 'Buzov',  '');
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-10', 3757,  50, 44, 169, 'Angelo',  '');
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-09', 2490,  50, 47, 169, 'Peer',  '');
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-20', 3653,  50, 53, 169, 'Rice',  '');
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-13',   53,  50, 54, 169, 'Weaver',  '');
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-10', 1368,  50, 64, 169, 'Gardner',  '');
 UPDATE deposit SET amount = (SELECT SUM(amount) FROM fees WHERE fk_deposit_id = 169) WHERE id = 169;
 
 
