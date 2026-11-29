@@ -54,6 +54,19 @@ INSERT INTO deposit (id, dt, is_reconciled) VALUES(170, '2026-11-27', 0); -- Dep
 INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-27',     0 100, 61, 170, 'Carenza',  'Cash Payment');
 UPDATE deposit SET amount = (SELECT SUM(amount) FROM fees WHERE fk_deposit_id = 170) WHERE id = 170;
 
+-- 2026-11-30 Deposit 171
+INSERT INTO deposit (id, dt, is_reconciled) VALUES(171, '2026-11-30', 0); -- Deposit 171
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-13',  2182, 50,  1, 171, 'Colley',  '');
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-20',  5961, 50,  4, 171, 'McClure',  '');
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-20', 10220, 50,  6, 171, 'Gleason',  '');
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-15',  8458, 50, 11, 171, 'Vossenkemper',  '');
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-14',  3531, 50, 13, 171, 'Downing',  '');
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-15',  3211, 50, 16, 171, 'Baysic',  '');
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-26',  2234, 50, 23, 171, 'Sullivan',  '');
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-19',  6865, 50, 50, 171, 'Hawkins',  '');
+
+
+UPDATE deposit SET amount = (SELECT SUM(amount) FROM fees WHERE fk_deposit_id = 171) WHERE id = 171;
 
 
 
