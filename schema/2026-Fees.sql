@@ -76,7 +76,7 @@ INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUE
 INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-12-01',  3629, 50, 31, 172, 'Degenhardt',  '');
 INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-24',   231, 50, 32, 172, 'McCowen',  '');
 INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-23',  5492, 50, 45, 172, 'Beerman',  '');
-INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-22',  1003, 50, 62, 172, 'Gardiner',  '');
+INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-11-22',  1003,100, 62, 172, 'Gardiner',  '');
 INSERT INTO fees(dt, ck_no, amount, fk_lot_id, fk_deposit_id, payee, note) VALUES('2026-12-03',  9601, 50, 66, 172, 'Eck',  '');
 UPDATE deposit SET amount = (SELECT SUM(amount) FROM fees WHERE fk_deposit_id = 172) WHERE id = 172;
 
